@@ -1,4 +1,4 @@
-# # Welcome to the MAME Downloader wiki!
+# Welcome to the MAME Downloader wiki!
 
 The **MAME Downloader** was a quick tool to download the contents of the 0.202 archive. The tool is a command line tool that allows you to specify the location of the library, the target folder, and allows you to resume a download session at a particular file. Since the download now totals more than 60 gigs, it can take a while.
 
